@@ -605,7 +605,7 @@ const AboutPage = () => (
 
             {/* Instagram Card */}
             <a 
-              href="https://www.instagram.com/achrafn.ai/" 
+              href="https://www.instagram.com/achraf1space/" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="flex flex-col items-center justify-center p-5 bg-gray-50 hover:bg-blue-50/50 rounded-2xl border border-gray-100 hover:border-blue-100 transition-all duration-300 group cursor-pointer"
@@ -619,7 +619,7 @@ const AboutPage = () => (
                 />
               </div>
               <span className="text-sm font-semibold text-gray-800 mt-3 group-hover:text-blue-600 transition-colors">Instagram</span>
-              <span className="text-xs text-gray-500 mt-1 font-mono" dir="ltr">@achrafn.ai</span>
+              <span className="text-xs text-gray-500 mt-1 font-mono" dir="ltr">@achraf1space</span>
             </a>
           </div>
         </div>
